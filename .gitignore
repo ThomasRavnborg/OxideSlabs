@@ -23,6 +23,5 @@ mount/
 animations/
 figures/
 *.log
-*.out
 MLtest/
 temp/
